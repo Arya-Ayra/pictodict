@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Learn English words with me on PictoDict</title>
+<meta property="og:title" content="Learn English words with me on PictoDict"><meta property="og:description" content="English words in pictures. Keep your streak together.">
+<style>body{font:17px/1.5 system-ui,sans-serif;background:#0f0f10;color:#fff;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}main{max-width:400px;padding:28px}h1{font-size:30px;line-height:1.15;margin:0 0 10px}p{color:#b5b5bb;margin:0 0 24px}a{display:block;text-align:center;text-decoration:none;font-weight:700;padding:15px;border-radius:14px;margin-top:10px}.a{background:#ffd54a;color:#111}.b{background:#2a2a2e;color:#fff}</style></head>
+<body><main><h1 id="t">Learn English words together</h1><p id="p">PictoDict shows you words in pictures. Install it, then come back here and tap Open.</p>
+<a class="a" id="o" href="https://play.google.com/store/apps/details?id=com.pictodict.app">Open PictoDict</a>
+<a class="b" href="https://play.google.com/store/apps/details?id=com.pictodict.app">Install from Google Play</a></main>
+<script>
+var u = (new URLSearchParams(location.search).get('u') || '').toLowerCase();
+if (/^[a-z0-9_.]{3,20}$/.test(u)) {
+  document.getElementById('t').textContent = u + ' invited you';
+  document.getElementById('o').href = 'intent://add/' + u + '#Intent;scheme=pictodict;package=com.pictodict.app;S.browser_fallback_url=' + encodeURIComponent('https://play.google.com/store/apps/details?id=com.pictodict.app') + ';end';
+}
+</script></body></html>
